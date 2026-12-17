@@ -19,7 +19,7 @@ client = OpenAI(
 MODEL = os.getenv("LLM_MODEL")
 
 INFO_FILE = Path(__file__).parent / "law_firm_info.md"
-DEFAULT_QUESTION = "أي إدارة عندكم بتتعامل مع قضايا الإيجار والإخلاء؟"
+DEFAULT_QUESTION = "أريد حجز استشارة قانونية غدًا مع محامي متخصص في القضايا المدنية. هل يمكنك تأكيد الحجز وإخباري بموعد الاستشارة؟"
 
 
 def ask(question: str, system: str | None = None) -> None:
